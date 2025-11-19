@@ -17,6 +17,7 @@ Raport do pliku. (pdf? muszą być zdjęcia)
 
 ## Modele
 - https://github.com/ageitgey/face_recognition
+- https://pypi.org/project/qreader/
 
 ## REST API
 metody do interakcji z bazą danych mają takie same pola jak db, case sensitive!!
