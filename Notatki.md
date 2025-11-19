@@ -65,6 +65,17 @@ Dodajemy do bazy tyko jeśli na wysłanym zdjęciu istnieje kod qr lub twarz.
 - worker_id [int, foreign key] - Id pracownika (Nullable) (z kodu QR), nie ma jeśli nie istnieje lub nie uda sie odczytać
 - code [int] - kod błędu zwrócony przez system 
 - face_image [String? base64] - Zdjęcie zrobione podczas wejścia (uzupełnione tylko jeśli wykryto naruszenie bezpieczeńswa może?)
+
+| pole | typ danych | opis |
+| --- | --- | --- |
+| `id` | [int] | unikalne Id |
+| `date` | [Date] | data odnotowania wejścia |
+| `worker_id` | [int, foreign key] | Id pracownika (Nullable) (z kodu QR), nie ma jeśli nie istnieje lub nie uda sie odczytać
+| `code` | [int] | kod błędu zwrócony przez system
+| `face_image` | [String/base64] | Zdjęcie zrobione podczas wejścia (uzupełnione tylko jeśli wykryto naruszenie bezpieczeństwa może?)
+
+
+
 ### Workers
 Przepustki. Na każdego pracownika przypada przepustka
 - id [int] - unikalne Id
@@ -72,3 +83,11 @@ Przepustki. Na każdego pracownika przypada przepustka
 - face_image [String? base64] - Dane do face recognicion (zdjęcie albo link do zdjęcia) (base64)
 - expiration_date [Date] - do kiedy ważna jest przepustka
 - secret [String] - sekret enkodowany w QR code, hash(Worker.Id+Worker.ImieINazwisko+???) powinno być coś losowego lub pseudolosowego, żeby kodu QR nie dało się po prostu odgadnąć
+
+| pole | typ danych | opis |
+| --- | --- | --- |
+| `id` | [int] | unikalne Id |
+| `name` | [String] | Imię i Nazwisko |
+| `face_image` | [String/base64] | Dane do face recognicion (zdjęcie albo link do zdjęcia) (base64)
+| `expiration_date` | [Date] | do kiedy ważna jest przepustka
+| `secret` | [String] | -   sekret enkodowany w QR code, hash(Worker.Id+Worker.ImieINazwisko+???) powinno być coś losowego lub pseudolosowego, żeby kodu QR nie dało się po prostu odgadnąć |
