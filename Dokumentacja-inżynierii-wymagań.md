@@ -49,9 +49,10 @@ Uwagi | Po poprawnym zweryfikowaniu pracownika, system powinien zaktualizować w
 <img height="765" alt="diagram_przypadkow_pracownik" src="https://github.com/user-attachments/assets/5ed6342b-05e4-4d24-bb7b-038c8d51b8ec" />
 
 ### Diagram Sekwencyjny UML
-<img height="591" alt="diagram_sekwencyjny" src="https://github.com/user-attachments/assets/b1598f24-27a6-45b8-8bfe-d55339bbde14" />
+<img alt="diagram_sekwencyjny" src="https://github.com/user-attachments/assets/b1598f24-27a6-45b8-8bfe-d55339bbde14" />
 
 
+<img alt="image" src="https://github.com/user-attachments/assets/9f1cfae5-b53b-4ae1-9822-8cb8a254449d" />
 
 
 ---
