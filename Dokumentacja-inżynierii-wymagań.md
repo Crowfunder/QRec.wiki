@@ -43,13 +43,13 @@ Uwagi | Po poprawnym zweryfikowaniu pracownika, system powinien zaktualizować w
 ## Przedstawienie modelowanego systemu za pomocą UML
 
 ### Opis Diagramu Przypadków Administrator
-<img width="100%" height="443" alt="diagram_przypadkow_admin" src="https://github.com/user-attachments/assets/e9c480a0-eb10-423c-a26b-a4801d4c1a71" />
+<img height="443" alt="diagram_przypadkow_admin" src="https://github.com/user-attachments/assets/e9c480a0-eb10-423c-a26b-a4801d4c1a71" />
 
 ### Opis Diagramu Przypadków Pracownik
-<img width="100%" height="765" alt="diagram_przypadkow_pracownik" src="https://github.com/user-attachments/assets/5ed6342b-05e4-4d24-bb7b-038c8d51b8ec" />
+<img height="765" alt="diagram_przypadkow_pracownik" src="https://github.com/user-attachments/assets/5ed6342b-05e4-4d24-bb7b-038c8d51b8ec" />
 
 ### Diagram Sekwencyjny UML
-<img width="100%" height="591" alt="diagram_sekwencyjny" src="https://github.com/user-attachments/assets/b1598f24-27a6-45b8-8bfe-d55339bbde14" />
+<img height="591" alt="diagram_sekwencyjny" src="https://github.com/user-attachments/assets/b1598f24-27a6-45b8-8bfe-d55339bbde14" />
 
 
 
