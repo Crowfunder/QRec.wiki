@@ -1,7 +1,15 @@
-Dokumentacja inżynierii wymagań
+# Dokumentacja inżynierii wymagań
 
-# Ustalony format danych wejściowych
-## Baza danych
+## Szczegóły zlecenia
+> Klientem jest firma przemysłowa zarządzająca dużą fabryką. Celem wdrożenia systemu jest skuteczna kontrola wejść na teren zakładu pracy. Aktualnie dostęp dla pracowników odbywa się przy użyciu kart magnetycznych, jednak coraz częściej obserwowane są nadużycia polegające na przekazywaniu kart dostępowych między pracownikami. Powoduje to błędne naliczanie czasu obecności oraz fałszywe raporty dotyczące czasu pracy.
+
+> Firma oczekuje rozwiązania, które pozwoli ograniczyć te nadużycia poprzez integrację dwóch mechanizmów: skanowania ważnej przepustki (QRcode) oraz automatycznej identyfikacji osoby na podstawie wizerunku twarzy w momencie wejścia na teren fabryki. Oprogramowanie powinno rejestrować wszystkie próby wejścia, odnotowywać szczegóły związane z identyfikacją i zapewniać raporty dotyczące efektywności oraz wykrytych nadużyć. System powinien także obsługiwać rejestr uprawnień pracowników oraz listę osób uprawnionych do wejścia.
+
+## Zespół
+<img width="1081" height="259" alt="image" src="https://github.com/user-attachments/assets/5e4c0659-75bb-429b-b2da-42673bcc1bda" />
+
+
+## Ustalony format danych wejściowych
 Struktura danych przechowywanych i przetwarzanych w systemie
 
 ### Entries
@@ -57,10 +65,10 @@ Uwagi | Po poprawnym zweryfikowaniu pracownika, system powinien zaktualizować w
 
 ---
 
-# Opis funkcjonalności
+## Opis funkcjonalności
 
-## Frontend
-### Obsługa wejść pracowników
+### Frontend
+#### Obsługa wejść pracowników
 Aplikacja wyświetla na żywo obraz z kamery. \
 Jeżeli aktualny obraz nie zawiera Pracownika lub kodu QR, na ekranie wyświetla się stosowny komunikat. \
 Co 3 sekundy obraz z kamery przesyłany jest do API celem rozpoznania aktualnego stanu sytuacji. \
@@ -81,13 +89,9 @@ Raport generowany jest do pliku PDF.
 
 
 
-## Backend
+### Backend
 
-### Modele i biblioteki do realizacji projektu
-- https://github.com/ageitgey/face_recognition
-- https://pypi.org/project/qreader/
-
-### REST API
+#### REST API
 Metody do interakcji z bazą danych. \
 Zawierają one takie same pola jak pola w bazie danych. Wielkość liter jest rozróżnialna.
 #### GET /api/workers
@@ -95,32 +99,38 @@ Pobranie danych wszystkich pracowników
 ##### parametry
 id - metoda przyjmuje id pracownika, jeśli nie zostanie podane wyświetl wszystkich.
 
-### POST /api/workers
+#### POST /api/workers
 Dodaje pracownika. \
 Wymagane form body z wszystkimi parametrami pracownika uzupełnionymi.
 
-### PUT /api/workers?id=X
+#### PUT /api/workers?id=X
 Aktualizuje pracownika, nie wymaga wszystkich pól z bazy danych w form body, aktualizuje tylko podane pola.
 
-### GET /api/entries (? czy potrzebne)
+#### GET /api/entries (? czy potrzebne)
 Ściąga log z wejścia. Jeśli podane jest id to odczytuje tylko wejście o podanym id, jeśli nie to zwraca wszystkie.
 ##### parametry
 id - id entry
 
-## POST /api/entries
+#### POST /api/entries
 Przesyła wejście. Wymaga wszystkich pól z bazy danych w form body. 
 
-## GET /api/raport
+#### GET /api/raport
 Zwraca raport w formacie PDF.
-#### parametry
+##### parametry
 - date_from - od kiedy (opcjonalny)
 - date_to - do kiedy (opcjonalny)
 - pracownik_id (opcjonalny)
 - wejscia_niepoprawne (opcjonane, filtr)
 - wejscia_poprawne (opcjonalne, filtr)
 
-### POST /api/skan
+#### POST /api/skan
 Wysłanie aktualnego obrazu z kamery do backend.
 Zwracany jest kod błędu i tekstowo opis błędu.
 
 
+## Technologie
+- Python Flask
+- Ageiget/face_recognition
+- Python PIL
+- React Native
+- PostgreSQL
