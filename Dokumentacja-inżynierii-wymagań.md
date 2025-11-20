@@ -6,7 +6,7 @@
 > Firma oczekuje rozwiązania, które pozwoli ograniczyć te nadużycia poprzez integrację dwóch mechanizmów: skanowania ważnej przepustki (QRcode) oraz automatycznej identyfikacji osoby na podstawie wizerunku twarzy w momencie wejścia na teren fabryki. Oprogramowanie powinno rejestrować wszystkie próby wejścia, odnotowywać szczegóły związane z identyfikacją i zapewniać raporty dotyczące efektywności oraz wykrytych nadużyć. System powinien także obsługiwać rejestr uprawnień pracowników oraz listę osób uprawnionych do wejścia.
 
 ## Zespół
-<img width="1081" height="259" alt="image" src="https://github.com/user-attachments/assets/5e4c0659-75bb-429b-b2da-42673bcc1bda" />
+<img alt="image" src="https://github.com/user-attachments/assets/5e4c0659-75bb-429b-b2da-42673bcc1bda" />
 
 
 ## Ustalony format danych wejściowych
