@@ -140,3 +140,6 @@ Standardowa biblioteka w Pythonie do obróbki zdjęć - będziemy obsługiwać z
 
 ### React Native
 Złoty standard branżyu jeśli chodzi o Front-end, upraszcza szybkie prototypowanie i nie wymaga wiele implementacji by uzyskać minimalny i elegancki interfejs. Jest to również biblioteka, z którą dobrze zaznajomiony jest nasz zespół.
+
+### SQLite
+Dobrze zintegrowana poprzez SQLAlchemy z Pythonem. Wygodny silnik bazy danych, bardzo prosty w implementacji i przy szybkim prototypowaniu, łatwo można w nim korygować błędy lub korupcje bazy danych.
