@@ -129,11 +129,14 @@ Zwracany jest kod błędu i tekstowo opis błędu.
 
 
 ## Technologie
-- Python Flask
+### Python Flask
 Python jest uniwersalnym językiem, z którym dobrze zaznajomiony jest cały zespół. Jest on również na tyle dynamiczny, że upraszcza ewolucję oprogramowania w sytuacji zaistnienia nowych wymagań czy potrzeb. Wybraliśmy architekturę komunikacji front-endu z back-endem poprzez REST-API - Flask jest tutaj kompromisem pomiędzy bardzo zaawansowanym ale też skomplikowanym Django, a bardzo prostym w obsłudze ale miejscami wybrakowanym FastAPI.  
-- Ageiget/face_recognition
+
+### Ageiget/face_recognition
 Biblioteka ta udostępnia bardzo prosty interfejs porównywania biometrii ze zdjęć, co bardzo upraszcza implementację i redukuje margines błędu po naszej stronie. Jest on również, przynajmniej według demo, bardzo skuteczny.
-- Python PIL
+
+### Python PIL
 Standardowa biblioteka w Pythonie do obróbki zdjęć - będziemy obsługiwać zarówno zdjęcia osób do skanów, jak również kody QR.
-- React Native
-Złoty standard branżowy jeśli chodzi o Front-end, upraszcza szybkie prototypowanie i nie wymaga wiele implementacji by uzyskać minimalny i elegancki interfejs. Jest to również biblioteka, z którą dobrze zaznajomiony jest nasz zespół.
+
+### React Native
+Złoty standard branżyu jeśli chodzi o Front-end, upraszcza szybkie prototypowanie i nie wymaga wiele implementacji by uzyskać minimalny i elegancki interfejs. Jest to również biblioteka, z którą dobrze zaznajomiony jest nasz zespół.
