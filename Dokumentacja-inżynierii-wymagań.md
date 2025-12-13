@@ -127,6 +127,13 @@ Zwraca raport w formacie PDF.
 Wysłanie aktualnego obrazu z kamery do backend.
 Zwracany jest kod błędu i tekstowo opis błędu.
 
+Parametr:
+- file - Załączony plik zdjęcia
+
+Zwraca:
+- code - Kod błędu, 0 lub inny
+- text - Wiadomość tekstowa nt. błędu
+
 
 ## Technologie
 ### Python Flask
