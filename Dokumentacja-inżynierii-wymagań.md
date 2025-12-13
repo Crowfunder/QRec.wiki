@@ -31,7 +31,7 @@ Tabela zawiera przepustki pracowników. Na każdego pracownika przypada jedna pr
 | --- | --- | --- |
 | `id` | [int] | Unikalne Id pracownika |
 | `name` | [String] | Imię i Nazwisko pracownika |
-| `face_image` | [String/base64] | Aktualne zdjęcie pracownika (base64)
+| `face_image` | [String] | Embedding (lub embeddingi) aktualnego zdjęcia pracownika. 
 | `expiration_date` | [Date] | Data i godzina upływu ważności przepustki
 | `secret` | [String] | Secret zakodowany w QR code. <br> Secrete przyjmuje postać hash(Worker.Id, Worker.ImieINazwisko, randValue). <br> Użyta losowość uniemożliwia odgadnięcie kodu.
 
