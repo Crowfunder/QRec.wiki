@@ -111,7 +111,14 @@ Wymagane form body z wszystkimi parametrami pracownika uzupełnionymi.
 - file - Plik, zdjęcie twarzy pracownika
 
 #### PUT /api/workers/<id>
-Aktualizuje pracownika, nie wymaga wszystkich pól z bazy danych w form body, aktualizuje tylko podane pola.
+Aktualizuje pracownika, **nie wymaga wszystkich pól** w form body, aktualizuje tylko podane pola.
+
+##### Elementy form body
+- name - Imie pracownika
+- expiration_date - Timestamp wygaśnięcia przepustki pracownika
+
+##### Załączniki
+- file - Plik, zdjęcie twarzy pracownika
 
 #### GET /api/entries (? czy potrzebne)
 Ściąga log z wejścia. Jeśli podane jest id to odczytuje tylko wejście o podanym id, jeśli nie to zwraca wszystkie.
