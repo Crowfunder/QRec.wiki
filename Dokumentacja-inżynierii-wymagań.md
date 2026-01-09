@@ -94,7 +94,7 @@ Raport generowany jest do pliku PDF.
 #### REST API
 Metody do interakcji z bazą danych. \
 Zawierają one takie same pola jak pola w bazie danych. Wielkość liter jest rozróżnialna.
-#### GET /api/workers
+#### GET /api/workers oraz GET /api/workers/<id>
 Pobranie danych wszystkich pracowników
 ##### parametry
 id - metoda przyjmuje id pracownika, jeśli nie zostanie podane wyświetl wszystkich.
@@ -103,7 +103,7 @@ id - metoda przyjmuje id pracownika, jeśli nie zostanie podane wyświetl wszyst
 Dodaje pracownika. \
 Wymagane form body z wszystkimi parametrami pracownika uzupełnionymi.
 
-#### PUT /api/workers?id=X
+#### PUT /api/workers/<id>
 Aktualizuje pracownika, nie wymaga wszystkich pól z bazy danych w form body, aktualizuje tylko podane pola.
 
 #### GET /api/entries (? czy potrzebne)
