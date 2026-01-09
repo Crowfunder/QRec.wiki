@@ -97,16 +97,18 @@ Zawierają one takie same pola jak pola w bazie danych. Wielkość liter jest ro
 #### GET /api/workers oraz GET /api/workers/<id>
 Pobranie danych wszystkich pracowników
 ##### parametry
-id - metoda przyjmuje id pracownika, jeśli nie zostanie podane wyświetl wszystkich.
+- id - metoda przyjmuje id pracownika, jeśli nie zostanie podane wyświetl wszystkich.
 
 #### POST /api/workers
 Dodaje pracownika. \
 Wymagane form body z wszystkimi parametrami pracownika uzupełnionymi.
 
 ##### Elementy form body
-name - Imie pracownika
-expiration_date - Timestamp wygaśnięcia przepustki pracownika
-file - Plik, zdjęcie twarzy pracownika
+- name - Imie pracownika
+- expiration_date - Timestamp wygaśnięcia przepustki pracownika
+
+##### Załączniki
+- file - Plik, zdjęcie twarzy pracownika
 
 #### PUT /api/workers/<id>
 Aktualizuje pracownika, nie wymaga wszystkich pól z bazy danych w form body, aktualizuje tylko podane pola.
@@ -114,10 +116,7 @@ Aktualizuje pracownika, nie wymaga wszystkich pól z bazy danych w form body, ak
 #### GET /api/entries (? czy potrzebne)
 Ściąga log z wejścia. Jeśli podane jest id to odczytuje tylko wejście o podanym id, jeśli nie to zwraca wszystkie.
 ##### parametry
-id - id entry
-
-#### POST /api/entries
-Przesyła wejście. Wymaga wszystkich pól z bazy danych w form body. 
+- id - id entry
 
 #### GET /api/raport
 Zwraca raport w formacie PDF.
