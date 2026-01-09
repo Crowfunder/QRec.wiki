@@ -103,6 +103,11 @@ id - metoda przyjmuje id pracownika, jeśli nie zostanie podane wyświetl wszyst
 Dodaje pracownika. \
 Wymagane form body z wszystkimi parametrami pracownika uzupełnionymi.
 
+##### Elementy form body
+name - Imie pracownika
+expiration_date - Timestamp wygaśnięcia przepustki pracownika
+file - Plik, zdjęcie twarzy pracownika
+
 #### PUT /api/workers/<id>
 Aktualizuje pracownika, nie wymaga wszystkich pól z bazy danych w form body, aktualizuje tylko podane pola.
 
